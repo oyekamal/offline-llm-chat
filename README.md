@@ -4,6 +4,10 @@
 
 > Built with [WebLLM](https://github.com/mlc-ai/web-llm) (WebGPU) and [wllama](https://github.com/ngxson/wllama) (llama.cpp → WASM, CPU) — automatic fallback, so it works on any modern browser, with or without a GPU.
 
+| 💬 Chat | 👾 AI Overlord |
+|---|---|
+| ![Chat with an offline LLM](docs/screenshot-chat.png) | ![AI Overlord — LLM-directed space shooter](docs/screenshot-game.png) |
+
 ## ✨ What's inside
 
 | Page | What it does |
